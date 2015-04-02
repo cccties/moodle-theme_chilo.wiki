@@ -16,7 +16,7 @@ chiloflag パラメータはビットフラグにより機能を表現します�
 例）  
 http://example.net/course/view.php?id=2&chiloflag=2
 
-常にシンプル表示にする方法
+デフォルトをシンプル表示にする方法
 ---------------------------------
 theme/chilo/javascript/styleSwitcher.js の最初にある、  
 ALLWAYS SIMPLE が trueの状態で、デフォルトをシンプル表示にすることができます。
