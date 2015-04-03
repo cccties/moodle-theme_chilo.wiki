@@ -1,56 +1,13 @@
-テーマの使用方法
-============
+## CHiLOとは
 
-パラメータ引数
----------------------------------
-通常のmoodleへのアクセスに使われるURLに対して、chiloflag パラメータを付加します（GETメソッド）  
-chiloflag パラメータはビットフラグにより機能を表現します。
+従来のオンラインコースは、受講者が決められた開講期間、教材、確認テスト、〆切りに縛られて学習を進めなくてはいけませんでした。CHiLOは、電子書籍「CHiLO Book」を学習者が自らの目的、好みに合わせ自由に選び自由に学習する、新しいラーニングシステムを提案します。
 
-|ビット|内容|
-|---|---|
-|0|デフォルト状態を表示する|
-|1|iBooks に戻るリンクを表示する|
-|2|シンプル表示を解除する|
-|3|iBooks に戻るリンクを表示する + シンプル表示の解除|
+[About CHiLO](http://www.cccties.org/activities/chilo/)･･･CHiLOの概要
 
-例）  
-http://example.net/course/view.php?id=2&chiloflag=2
+[Trying Out CHiLO](http://www.cccties.org/activities/chilo/trying-out-chilo/)･･･CHiLOシステムの概要
 
-デフォルトをシンプル表示にする方法
----------------------------------
-theme/chilo/javascript/styleSwitcher.js の最初にある、  
-ALLWAYS SIMPLE が trueの状態で、デフォルトをシンプル表示にすることができます。
+[CHiLO Bookライブラリ](http://chilos.jp)･･･無料CHiLO Bookの公開ライブラリ
 
-    (function( window, document ){
-    var /* 常に デザインをシンプル化する場合は、true にします*/
-    ALLWAYS_SIMPLE = true,
-
-デフォルトでシンプル表示をさせたくない場合は、false に切り替えてください。
-
-表示・非表示をする箇所の設定
----------------------------------
-theme/chilo/style/custom.css で、画面上での表示・非表示を設定できます。
-
-例）タイトルの表示・非表示を切り替えたい場合  
-
-表示  
-
-    /* .simple-view h1, (4) タイトルを非表示にする */
-
-非表示  
-
-    .simple-view h1, /* (4) タイトルを非表示にする */
-
-iBooksへ戻る の差し替え方法
----------------------------------
-画像やURL先を変更したい場合、theme/chilo/javascript/styleSwitcher.js の以下を変更してください。
-
-    elm.href      = 'ibooks:';
-    elm.innerHTML = '<img src="/theme/chilo/pix/returniBooks.png">';
-
-例）iBooksの戻る処理をやめ、指定のURLを入れたい場合  
-
-    elm.href      = 'http://example.net/';
-
+[サポートサービス](http://www.cccties.org/activities/chilo/support/)･･･CHiLO利用のための各種サービス
 
 
