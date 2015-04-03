@@ -1,6 +1,6 @@
 ## CHiLOとは
 
-CHiLOは、電子書籍「CHiLO Book」を学習者が自らの目的、好みに合わせ自由に選び自由に学習する、新しいラーニングシステムを提案します。
+CHiLOは、電子書籍「CHiLO Book」を学習者が自らの目的、好みに合わせ自由に選び自由に学習する、新しいラーニングシステムです。
 
 [About CHiLO](http://www.cccties.org/activities/chilo/)･･･CHiLOの概要
 
