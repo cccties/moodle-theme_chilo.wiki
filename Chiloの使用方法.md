@@ -14,13 +14,13 @@ iBooks 等から chilo テーマでカスタマイズされた画面を表示さ
 以下に指定例を示します．
 
 * iBook に戻るリンクを表示する  
-https://chilo-dev-lms26p.ueo.co.jp/course/view.php?id=2&chiloflag=1
+http://example.net/course/view.php?id=2&chiloflag=1
 * シンプル表示を解除する  
-https://chilo-dev-lms26p.ueo.co.jp/course/view.php?id=2&chiloflag=2
+http://example.net/course/view.php?id=2&chiloflag=2
 * iBooks に戻るリンクを表示 + シンプル表示の解除  
-https://chilo-dev-lms26p.ueo.co.jp/course/view.php?id=2&chiloflag=3
+http://example.net/course/view.php?id=2&chiloflag=3
 * デフォルト状態（PC から見た状態）を確認する  
-https://chilo-dev-lms26p.ueo.co.jp/course/view.php?id=2&chiloflag=0
+http://example.net/course/view.php?id=2&chiloflag=0
 
 ## 常にシンプル表示にする方法
 
