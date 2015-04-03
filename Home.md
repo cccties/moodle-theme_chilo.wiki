@@ -10,4 +10,4 @@
 
 [サポートサービス](http://www.cccties.org/activities/chilo/support/)･･･CHiLO利用のための各種サービス
 
-[CHiLO Producer](http://www.cccties.org/activities/chilo/support/)･･･CHiLO Bookを制作できるJAVAベースのソフトウェア
+[CHiLO Producer](https://github.com/cccties/CHiLO-Producer)･･･CHiLO Bookが制作できるJAVAベースのソフトウェア
