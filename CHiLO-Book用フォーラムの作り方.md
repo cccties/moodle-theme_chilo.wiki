@@ -1,6 +1,14 @@
-1. Moodle内でフォーラムを作成します
-2. フォーラムビューページのURL（例：http://example.net/mod/forum/view.php?id=0
-）をコピーします。
-3. コピーしたURLを[CHiLO Producer のExcelのコミュニティURL項目に貼り付けます](https://github.com/cccties/CHiLO-Producer/wiki/01.CHiLO-Book%E3%81%AE%E5%88%B6%E4%BD%9C#Excel)
+## 作成の流れ
 
-※コミュニティURL項目は、別にMoodleのフォーラムでなくてもFacebookでもTwitterでも好きなURLを入れてかまいません。
+1.	フォーラムを作成します
+	
+	参考）https://docs.moodle.org/en/Forum_module
+
+2.	作成したフォーラムのビューページURL（例：http://・・・/mod/forum/view.php?id=1 ）を  
+	CHiLO Producerの CHiLO Book構造ファイル に記載します。
+
+
+## ポイント
+
+フォーラム作成時の設定で、購読モードを「強制購読」や「自動購読」にすると、
+ユーザーがフォーラムに参加した時点で通知メールが飛ぶようになりますので注意。
