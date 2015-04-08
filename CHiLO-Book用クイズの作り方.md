@@ -26,7 +26,6 @@ CHiLOでは、コース内のクイズに合格→バッジの自動発行を想
 	
 4.	作成したクイズのビューページURL（例：http://・・・/mod/quiz/view.php?id=1 ）をCHiLO Producerの CHiLO Book構造ファイル に記載します。
 
-5.	バッジ設定方法に進みます
 
 
 ## ポイント
