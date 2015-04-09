@@ -1,7 +1,7 @@
 ## CHiLOとは
 
-CHiLOⓇは、オープンエデュケーションの普及を目的に、[NPO CCC-TIES](http://www.cccties.org)によりが開発した、電子書籍を使った次世代学習システムです。
- このソフトウェアは、[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ の一部として提供されています。
+[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ は、オープンエデュケーションの普及を目的に、[NPO CCC-TIES](http://www.cccties.org)によりが開発した、電子書籍を使った次世代学習システムです。
+ このソフトウェアは、CHiLOⓇ の一部として提供されています。
 
 |クイズ・フォーラムの作り方| |
 |---|---|
