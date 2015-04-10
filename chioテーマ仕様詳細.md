@@ -30,9 +30,8 @@ theme/chilo/javascript/styleSwitcher.js の最初にある ALLWAYS SIMPLE を tr
 
 ## タイトルの表示・非表示
 
-theme/chilo/style/custom.css の最初の方にある，以下を変更することでタイトルの表示，非表示を設定できます．
+theme/chilo/style/custom.css の最初の方にある，以下の部分のコメントアウトをはずすことで、タイトルの表示，非表示を設定できます．
 
-    /* 要素の非表示 */
     /* .simple-view h1, (4) タイトルを非表示にする */
 
 ## 「iBooks へ戻る」リンク画像の差し替え方法
