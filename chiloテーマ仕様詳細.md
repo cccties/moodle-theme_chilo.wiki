@@ -22,7 +22,7 @@ http://example.net/course/view.php?id=2&chiloflag=0
 
 ## 常にシンプル表示にする方法
 
-_theme/chilo/javascript/styleSwitcher.js_ の最初にある _ALLWAYS SIMPLE_ を _true_に書き換えることで、引数の指定にかかわらず、常にシンプル表示にすることができます。
+_theme/chilo/javascript/styleSwitcher.js_ の方に最初にある _ALLWAYS SIMPLE_ を _true_に書き換えることで、引数の指定にかかわらず、常にシンプル表示にすることができます。
 
 ```javascript
 (function( window, document ){
