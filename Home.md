@@ -3,7 +3,7 @@
 
 |クイズ・フォーラムの作り方| |
 |---|---|
-|[00. 事前準備](https://github.com/cccties/moodle-theme_chilo/wiki/00.-事前準備)|まず、こちらをお読みください。|
+|[00. 事前準備](https://github.com/cccties/moodle-theme_chilo/wiki/00.事前準備)|まず、こちらをお読みください。|
 |[01. コースの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/01.CHiLO-Book用コースの作り方)|CHiLO Book用のクイズ・フォーラムを作る前にコースの設定をします。|
 |[02. クイズの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/02.CHiLO-Book用クイズの作り方)|CHiLO Book用のクイズを作ります。|
 |[03. フォーラムの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/03.CHiLO-Book用フォーラムの作り方)|CHiLO Book用のフォーラムを作ります|
