@@ -34,7 +34,7 @@ ALLWAYS_SIMPLE = false,
 
 theme/chilo/style/custom.css の最初の方にある、以下の部分のコメントアウトをはずすことで、タイトルを非表示にできます。
 
-```css
+```
 /* .simple-view h1, (4) タイトルを非表示にする */
 ```
 
