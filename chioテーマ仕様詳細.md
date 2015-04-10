@@ -24,15 +24,19 @@ http://example.net/course/view.php?id=2&chiloflag=0
 
 theme/chilo/javascript/styleSwitcher.js の最初にある ALLWAYS SIMPLE を trueに書き換えることで，引数の指定にかかわらず，常にシンプル表示にすることができます．
 
-    (function( window, document ){
-    var /* 常に デザインをシンプル化する場合は、true にします*/
-    ALLWAYS_SIMPLE = false,
+```javascript
+(function( window, document ){
+var /* 常に デザインをシンプル化する場合は、true にします*/
+ALLWAYS_SIMPLE = false,
+```
 
 ## タイトルの表示・非表示
 
-theme/chilo/style/custom.css の最初の方にある，以下の部分のコメントアウトをはずすことで、タイトルの表示，非表示を設定できます．
+theme/chilo/style/custom.css の最初の方にある，以下の部分のコメントアウトをはずすことで、タイトルを非表示にできます。
 
-    /* .simple-view h1, (4) タイトルを非表示にする */
+```css
+/* .simple-view h1, (4) タイトルを非表示にする */
+```
 
 ## 「iBooks へ戻る」リンク画像の差し替え方法
 theme/chilo/pix/returniBooks.png が，「iBooks へ戻る」リンクの画像ファイルです．画像を変更する場合はこれを差し替えて下さい．
