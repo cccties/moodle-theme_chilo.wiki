@@ -3,11 +3,11 @@
 
 |クイズ・フォーラムの作り方| |
 |---|---|
-|[0. 事前準備](https://github.com/cccties/moodle-theme_chilo/wiki/0.-事前準備)|まず、こちらをお読みください。|
-|[1. コースの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/1.CHiLO-Book用コースの作り方)|CHiLO Book用のクイズ・フォーラムを作る前にコースの設定をします。|
-|[2. クイズの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/2.CHiLO-Book用クイズの作り方)|CHiLO Book用のクイズを作ります。|
-|[3. フォーラムの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/3.CHiLO-Book用フォーラムの作り方)|CHiLO Book用のフォーラムを作ります|
-|[4. バッジの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/4.CHiLO-Book用バッジの作り方)|クイズに合格すると発行されるバッジを設定します。|
+|[00. 事前準備](https://github.com/cccties/moodle-theme_chilo/wiki/00.-事前準備)|まず、こちらをお読みください。|
+|[01. コースの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/01.CHiLO-Book用コースの作り方)|CHiLO Book用のクイズ・フォーラムを作る前にコースの設定をします。|
+|[02. クイズの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/02.CHiLO-Book用クイズの作り方)|CHiLO Book用のクイズを作ります。|
+|[03. フォーラムの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/03.CHiLO-Book用フォーラムの作り方)|CHiLO Book用のフォーラムを作ります|
+|[04. バッジの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/04.CHiLO-Book用バッジの作り方)|クイズに合格すると発行されるバッジを設定します。|
 |[chioテーマ仕様詳細](https://github.com/cccties/moodle-theme_chilo/wiki/chioテーマ仕様詳細)|chioテーマをカスタマイズしたい場合はこちら|
 |[Issues](https://github.com/cccties/moodle-theme_chilo/issues)|ソフトの課題、質問、及び要望をご記載ください|
 |[お問い合わせ](http://www.cccties.org/contact/)|その他、お問い合わせはこちらまで|
