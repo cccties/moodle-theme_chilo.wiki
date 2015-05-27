@@ -17,3 +17,25 @@
 |[About CHiLO](http://www.cccties.org/activities/chilo/)|CHiLOの概要|
 |[Trying Out CHiLO](http://www.cccties.org/activities/chilo/trying-out-chilo/)|CHiLOシステムの概要|
 |[CHiLO Bookライブラリ](http://chilos.jp)|無料CHiLO Bookの公開ライブラリ|
+
+---
+
+[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ is a next-generation learning system utilizing ebooks developed by[NPO CCC-TIES](http://www.cccties.org) aiming at dissimination of open education.
+This software is provided as a part of CHiLOⓇ. 
+
+|How to create quizzes and forums| |
+|---|---|
+|[Advance preparation](https://github.com/cccties/moodle-theme_chilo/wiki/00.Advance preparation)|Read this first|
+|[How to create courses](https://github.com/cccties/moodle-theme_chilo/wiki/e01.How-to-create-courses-for-CHiLO-Book)|Configure the course prior to creating quizzes and forums for CHiLO Book|
+|[How to create quizzes](https://github.com/cccties/moodle-theme_chilo/wiki/e02.How-to-create-quizzes-for-CHiLO-Book)|Create quizzes for CHiLO Books.|
+|[How to create forums](https://github.com/cccties/moodle-theme_chilo/wiki/e03.How-to-create-forums-for-CHiLO-Book)|Create forums for CHiLO Books|
+|[How to create digital badges](https://github.com/cccties/moodle-theme_chilo/wiki/e04.How-to-create-digital-badges-for-CHiLO-Book)|Create the badges to be issued when the user passes the quiz.|
+|[Details of chilo theme features](https://github.com/cccties/moodle-theme_chilo/wiki/e05.Details-of-chilo-theme-features)|When necessary, customize chilo theme here.|
+|[Inquiries](https://github.com/cccties/moodle-theme_chilo/issues)|Enter any inquiries, opinions, or requests concernig the software.|
+|[Contact us](http://www.cccties.org/contact/)|Contact us here for other necessary assistance.|
+
+|Index for CHiLO| |
+|---|---|
+|[About CHiLO](http://www.cccties.org/activities/chilo/)|Outline of CHiLO|
+|[Trying Out CHiLO](http://www.cccties.org/activities/chilo/trying-out-chilo/)|Overview of the CHiLO system|
+|[CHiLO Book Library](http://chilos.jp)|An open library for downloading or browsing free CHiLO Books.|
