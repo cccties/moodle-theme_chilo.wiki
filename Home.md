@@ -20,10 +20,8 @@ English version is [HERE](#english).
 |[Trying Out CHiLO](http://www.cccties.org/activities/chilo/trying-out-chilo/)|CHiLOシステムの概要|
 |[CHiLO Bookライブラリ](http://chilos.jp)|無料CHiLO Bookの公開ライブラリ|
 
----
-# <a name="english">
-
-[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ is a next-generation learning system utilizing ebooks developed by[NPO CCC-TIES](http://www.cccties.org) aiming at dissimination of open education.
+***
+<a name="english">[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ is a next-generation learning system utilizing ebooks developed by[NPO CCC-TIES](http://www.cccties.org) aiming at dissimination of open education.
 This software is provided as a part of CHiLOⓇ. 
 
 |How to create quizzes and forums| |
