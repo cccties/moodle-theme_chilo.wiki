@@ -26,7 +26,7 @@ This software is provided as a part of CHiLOⓇ.
 
 |How to create quizzes and forums| |
 |---|---|
-|[Advance preparation](https://github.com/cccties/moodle-theme_chilo/wiki/00.Advance preparation)|Read this first|
+|[How to use](https://github.com/cccties/moodle-theme_chilo/wiki/e00.How-to-use)|Read this first|
 |[How to create courses](https://github.com/cccties/moodle-theme_chilo/wiki/e01.How-to-create-courses-for-CHiLO-Book)|Configure the course prior to creating quizzes and forums for CHiLO Book|
 |[How to create quizzes](https://github.com/cccties/moodle-theme_chilo/wiki/e02.How-to-create-quizzes-for-CHiLO-Book)|Create quizzes for CHiLO Books.|
 |[How to create forums](https://github.com/cccties/moodle-theme_chilo/wiki/e03.How-to-create-forums-for-CHiLO-Book)|Create forums for CHiLO Books|
