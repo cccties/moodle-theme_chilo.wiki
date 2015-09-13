@@ -5,7 +5,6 @@ English version is [HERE](#english).
 
 |クイズ・フォーラムの作り方| |
 |---|---|
-|[CHiLO のためのMoodle設定](https://github.com/cccties/moodle-theme_chilo/wiki/00.CHiLO のためのMoodle設定)|まず、こちらをお読みください。|
 |[コースの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/01.CHiLO-Book用コースの作り方)|CHiLO Book用のクイズ・フォーラムを作る前にコースの設定をします。|
 |[クイズの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/02.CHiLO-Book用クイズの作り方)|CHiLO Book用のクイズを作ります。|
 |[フォーラムの作り方](https://github.com/cccties/moodle-theme_chilo/wiki/03.CHiLO-Book用フォーラムの作り方)|CHiLO Book用のフォーラムを作ります|
@@ -26,7 +25,6 @@ This software is provided as a part of CHiLOⓇ.
 
 |How to create quizzes and forums| |
 |---|---|
-|[How to set Moodle for CHiLO](https://github.com/cccties/moodle-theme_chilo/wiki/e00.How to set Moodle for CHiLO)|Read this first|
 |[How to create courses](https://github.com/cccties/moodle-theme_chilo/wiki/e01.How-to-create-courses-for-CHiLO-Book)|Configure the course prior to creating quizzes and forums for CHiLO Book|
 |[How to create quizzes](https://github.com/cccties/moodle-theme_chilo/wiki/e02.How-to-create-quizzes-for-CHiLO-Book)|Create quizzes for CHiLO Books.|
 |[How to create forums](https://github.com/cccties/moodle-theme_chilo/wiki/e03.How-to-create-forums-for-CHiLO-Book)|Create forums for CHiLO Books|
