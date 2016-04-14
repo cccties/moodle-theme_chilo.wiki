@@ -1,1 +1,1 @@
-→ [TIES document](http://docs.cccties.org/category/moodle-theme_chilo/)
+→ [TIES docs](http://docs.cccties.org/category/moodle-theme_chilo/)
